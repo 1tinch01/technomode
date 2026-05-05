@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoMode Solutions | Software Enterprise</title>
+    <!-- Tipografía principal -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="hero" id="inicio">
+        
+        <!-- FONDO SVG ABSTRACTO Y SUTIL (Sin brillos, movimiento casi imperceptible) -->
+        <!-- FONDO UNDERWATER PREMIUM -->
+        <div class="hero-bg-underwater">
+            <div class="water-light-rays"></div>
+            <div class="water-caustics"></div>
+            <canvas id="water-canvas"></canvas>
+            <div class="bg-overlay"></div>
+        </div>
+        
+        <!-- NAVEGACIÓN PRINCIPAL -->
+        <div class="navbar" id="navbar">
+            <div class="container nav-container">
+                
+                <!-- LOGO INLINE SVG (Optimizado, responsivo y escalable) -->
+                <a href="#" class="logo-container" aria-label="Inicio TechnoMode">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" class="site-logo-svg" fill="none">
+                        <!-- Símbolo (Bloques de arquitectura/escalabilidad) -->
+                        <rect x="0" y="8" width="14" height="24" rx="4" fill="#4f46e5" />
+                        <rect x="11" y="0" width="14" height="32" rx="4" fill="#6366f1" opacity="0.95" />
+                        <rect x="22" y="8" width="14" height="24" rx="4" fill="#818cf8" opacity="0.9" />
+                        <!-- Texto del Logo (Pesos visuales contrastantes) -->
+                        <text x="48" y="26" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="700" fill="#f5f5f5" letter-spacing="-0.5">Techno<tspan font-weight="500" fill="#a3a3a3">Mode</tspan></text>
+                    </svg>
+                </a>
+                
+                <nav id="nav-links">
+                    <a href="#servicios">Soluciones</a>
+                    <a href="#precios">Precios</a>
+                    <a href="#metodologia">Metodología</a>
+                    <a href="#contacto" class="btn-nav">Contactar</a>
+                </nav>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+
+        <!-- CONTENIDO DEL HERO -->
+        <div class="container hero-container">
+            <!-- Izquierda: Textos y Botones -->
+            <div class="hero-content hero-load-anim">            
+                <h1 class="headline">
+                    Tecnología a medida <br>
+                    que <span class="text-accent">impulsa tu crecimiento</span>
+                </h1>
+                
+                <p class="subheadline">Desarrollamos soluciones tecnológicas robustas que optimizan tu infraestructura, automatizan operaciones complejas y preparan tu negocio para el crecimiento continuo.</p>
+                
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn-primary">Solicitar nuestros servicios</a>
+                    <a href="#servicios" class="btn-secondary">Explorar soluciones</a>
+                </div>
+
+                <div class="hero-trust-indicators">
+                    <span><i class="fas fa-check"></i> Alta disponibilidad</span>
+                    <span><i class="fas fa-check"></i> Arquitectura escalable</span>
+                    <span><i class="fas fa-check"></i> Código seguro</span>
+                </div>
+            </div>
+
+            <!-- Derecha: Tarjetas Visuales Flotantes -->
+            <div class="hero-visuals">
+                
+                <!-- Tarjeta 1: TMFE (Arriba a la derecha) -->
+                <a href="#precios" class="hero-floating-card card-tmfe hero-load-anim delay-1">
+                    <div class="floating-card-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80" alt="Dashboard TMFE">
+                    </div>
+                    <div class="floating-card-text">
+                        <div class="floating-icon"><i class="fas fa-chart-line"></i></div>
+                        <span>Controlá tu negocio con <strong>TMFE</strong></span>
+                    </div>
+                </a>
+
+                <!-- Tarjeta 2: Páginas Web (Abajo a la izquierda, solapada) -->
+                <a href="#servicios" class="hero-floating-card card-web hero-load-anim delay-2">
+                    <div class="floating-card-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" alt="Desarrollo de Páginas Web">
+                    </div>
+                    <div class="floating-card-text">
+                        <div class="floating-icon"><i class="fas fa-laptop-code"></i></div>
+                        <span>Conseguí tu página web con <strong>TMS</strong></span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- INDICADOR DE SCROLL -->
+        <div class="scroll-indicator hero-load-anim" style="animation-delay: 0.4s;">
+            <span>Descubrir</span>
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN: SOLUCIONES / SERVICIOS -->
+    <section class="services-section" id="servicios">
+        <div class="container text-center">
+            <h2 class="section-title reveal-up">Ecosistema de <span class="text-accent">Soluciones</span></h2>
+            <p class="section-subtitle reveal-up delay-1">Combinamos estrategia de negocio con estándares rigurosos de ingeniería.</p>
+        </div>
+
+        <div class="container">
+            <div class="services-grid-horizontal">
+                
+                <div class="service-card reveal-scale-in delay-0">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Sitios Web Corporativos">
+                    </div>
+                    <div class="service-content">
+                        <div class="card-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Desarrollamos tu sitio web</h3>
+                        <p>Sitios web de alto rendimiento, estructurados para SEO técnico y diseñados para maximizar la captación de leads cualificados B2B.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-scale-in delay-1">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Aplicaciones Web">
+                    </div>
+                    <div class="service-content">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Aplicaciones Web (SaaS)</h3>
+                        <p>Desarrollo de WebApps progresivas (PWA) con interfaces fluidas, bases de datos resilientes y conexiones mediante API REST/GraphQL.</p>
+                    </div>
+                </div>
+
+                <div class="service-card reveal-scale-in delay-2">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Sistemas ERP">
+                    </div>
+                    <div class="service-content">
+                        <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>Sistemas de Gestión (ERP)</h3>
+                        <p>Software administrativo a medida que centraliza inventario, facturación, recursos humanos y analítica de datos en tiempo real.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: PRECIOS -->
+    <section class="pricing-section" id="precios">
+        <div class="container text-center">
+            <h2 class="section-title reveal-up">Inversión y <span class="text-accent">Planes</span></h2>
+            <p class="section-subtitle reveal-up delay-1">Modelos de licenciamiento transparentes, sin costes ocultos ni fricción.</p>
+        </div>
+
+        <div class="container">
+            <div class="pricing-grid">
+                
+                <div class="tmfe-flagship-card reveal-up delay-0">
+                    <div class="tmfe-content">
+                        <div class="badge" style="margin-bottom: 12px; background: rgba(99, 102, 241, 0.1); border-color: rgba(99, 102, 241, 0.3); color: var(--brand-accent);">
+                            Software Propietario
+                        </div>
+                        <h3 class="pricing-title" style="font-size: 2.2rem; font-weight: 800; color: var(--text-main);">
+                            TMFE <span style="font-weight: 400; color: var(--text-muted);">| Sistema de Gestión</span>
+                        </h3>
+                        <p class="pricing-desc" style="font-size: 1.1rem; max-width: 600px; margin-bottom: 32px;">
+                            Toma el control total de tu negocio en una sola pantalla. Olvídate del Excel, automatiza tus operaciones diarias y toma decisiones estratégicas basadas en datos reales.
+                        </p>
+                        
+                        <!-- Grilla de beneficios fácil de leer -->
+                        <div class="tmfe-features-grid">
+                            <span><i class="fas fa-chart-pie"></i> Dashboard de Métricas en vivo</span>
+                            <span><i class="fas fa-boxes"></i> Control de Stock y Ventas</span>
+                            <span><i class="fas fa-users"></i> Gestión CRM de Clientes</span>
+                            <span><i class="fas fa-truck"></i> Proveedores y Compras</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tmfe-action">
+                        <div class="pricing-price" style="justify-content: center;">
+                            $100.000<span style="font-size: 0.9rem;">/pago único</span>
+                        </div>
+                        <p class="text-muted text-center" style="font-size: 0.85rem; margin-bottom: 24px; margin-top: -12px;">
+                            Licencia tuya de por vida.<br>Cero comisiones por venta.
+                        </p>
+                        <a href="#contacto" class="btn-primary w-100 text-center">Adquirir TMFE</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card reveal-up delay-1">
+                    <!-- Badge de exclusividad -->
+                    <div style="display: inline-block; background: rgba(0, 229, 255, 0.1); color: var(--brand-cyan); font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 6px; margin-bottom: 16px; border: 1px solid rgba(0, 229, 255, 0.2); letter-spacing: 0.5px; width: fit-content;">
+                        <i class="fas fa-plug" style="margin-right: 4px;"></i> Add-on exclusivo TMFE
+                    </div>
+                    
+                    <h3 class="pricing-title">Carga Inicial de Datos</h3>
+                    <div class="pricing-price price-sm">$30.000</div>
+                    
+                    <p class="pricing-desc">Delegá el trabajo pesado. Nos encargamos de migrar y estructurar todo tu catálogo de productos, stock base y clientes para que tu sistema TMFE quede listo para operar desde el minuto cero.</p>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Setup "Llave en mano"</li>
+                        <li><i class="fas fa-check"></i> Importación masiva (CSV/Excel)</li>
+                        <li><i class="fas fa-check"></i> Ahorro inmediato de horas operativas</li>
+                    </ul>
+                    
+                    <a href="#contacto" class="btn-secondary w-100 text-center mt-auto">Añadir a mi licencia</a>
+                </div>
+
+                <!-- ==========================================
+                     OPCIÓN 1: PAGO ÚNICO
+                     ========================================== -->
+                <div class="pricing-card featured reveal-up delay-0">
+                    <div class="featured-badge">Propiedad Total</div>
+                    
+                    <h3 class="pricing-title">Sitio Web (Pago Único)</h3>
+                    <div class="pricing-price">$250.000</div>
+                    
+                    <p class="pricing-desc">Desarrollamos tu página web a medida y te entregamos el 100% del código fuente. Pagás una sola vez y la plataforma es tuya para siempre.</p>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Diseño 100% personalizado</li>
+                        <li><i class="fas fa-check"></i> Código fuente de tu propiedad</li>
+                        <li><i class="fas fa-check"></i> Sin ataduras ni mensualidades operativas</li>
+                    </ul>
+                    
+                    <a href="#contacto" class="btn-primary w-100 text-center mt-auto">Desarrollar mi web</a>
+                </div>
+
+                <!-- ==========================================
+                     OPCIÓN 2: SUSCRIPCIÓN (Website as a Service)
+                     ========================================== -->
+                <div class="pricing-card reveal-up delay-2">
+                    <!-- Badge para aclarar que incluye todo -->
+                    <div style="display: inline-block; background: rgba(99, 102, 241, 0.1); color: var(--brand-accent); font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 6px; margin-bottom: 16px; border: 1px solid rgba(99, 102, 241, 0.2); letter-spacing: 0.5px; width: fit-content;">
+                        <i class="fas fa-sync-alt" style="margin-right: 4px;"></i> Todo Incluido
+                    </div>
+                    
+                    <h3 class="pricing-title">Sitio Web por Suscripción</h3>
+                    <div class="pricing-price">$30.000<span>/mes</span></div>
+                    
+                    <!-- Precio Anual Estratégico -->
+                    <div style="font-size: 0.85rem; color: var(--brand-accent); font-weight: 600; margin-top: -16px; margin-bottom: 24px;">
+                        o $300.000 / año (Ahorrás 2 meses)
+                    </div>
+                    
+                    <p class="pricing-desc">Obtené tu página web profesional sin una gran inversión inicial. Cubrimos el desarrollo, alojamiento y mantenimiento en una sola cuota accesible.</p>
+                    
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Desarrollo y diseño web incluido</li>
+                        <li><i class="fas fa-check"></i> Hosting rápido y certificado SSL</li>
+                        <li><i class="fas fa-check"></i> Soporte técnico y modificaciones</li>
+                    </ul>
+                    
+                    <a href="#contacto" class="btn-secondary w-100 text-center mt-auto">Suscribirme ahora</a>
+                </div>
+
+            </div>
+
+            <div class="demo-cta-banner reveal-up delay-2">
+                <div class="demo-cta-content">
+                    <h3>¿Queres controlar tu negocio?</h3>
+                    <p>Solicita la demo de TMFE y experimenta todas las funcionalidades de nuestro software de forma totalmente gratuita durante 10 días. Sin compromisos ni tarjetas de crédito.</p>
+                </div>
+                <div class="demo-cta-action">
+                    <a href="#contacto" class="btn-primary">Solicitar demo gratuita</a>
+                </div>
+            </div>
+
+            <div class="pricing-trust reveal-up delay-3">
+                <span><i class="fas fa-shield-alt text-accent"></i> Transparencia total</span>
+                <span><i class="fas fa-server text-accent"></i> Infraestructura dedicada</span>
+                <span><i class="fas fa-headset text-accent"></i> Soporte B2B</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: METODOLOGÍA (Visual & Interactive Timeline) -->
+    <section class="process-section" id="metodologia">
+        <div class="container process-container">
+            
+            <!-- Columna Izquierda (Fija al hacer scroll) -->
+            <div class="process-sticky">
+                <!-- Efecto visual de fondo para que no quede aburrido -->
+                <div class="sticky-glow-orb"></div>
+                
+                <div class="badge">Metodología TMS</div>
+                <h2 class="section-title">El camino hacia tu <span class="text-gradient">nuevo sistema</span></h2>
+                <p class="section-subtitle" style="margin-left: 0; text-align: left; max-width: 90%;">
+                    Hacemos que el desarrollo de software sea un proceso transparente, predecible y sin dolores de cabeza. Nos ocupamos de lo complejo para que vos te enfoques en tu negocio.
+                </p>
+            </div>
+
+            <!-- Columna Derecha (Tarjetas Visuales) -->
+            <div class="process-steps">
+                
+                <!-- Paso 1 -->
+                <div class="process-step-card reveal-up delay-0">
+                    <div class="step-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Estrategia y Diagnóstico">
+                        <div class="step-number-overlay">01</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <div class="step-icon"><i class="fas fa-comments"></i></div>
+                            <h3>Diagnóstico y Estrategia</h3>
+                        </div>
+                        <p>Nos reunimos para entender cómo funciona tu empresa. Identificamos tus cuellos de botella y definimos exactamente qué necesita hacer el software para ahorrarte tiempo y aumentar tu rentabilidad.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="process-step-card reveal-up delay-0">
+                    <div class="step-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Diseño Visual y UX">
+                        <div class="step-number-overlay">02</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <div class="step-icon"><i class="fas fa-pen-ruler"></i></div>
+                            <h3>Diseño Visual e Interfaces</h3>
+                        </div>
+                        <p>Antes de programar nada, te mostramos maquetas visuales e interactivas. Así podrás ver y "tocar" cómo quedará el sistema, asegurando que sea súper fácil e intuitivo para todo tu equipo.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="process-step-card reveal-up delay-0">
+                    <div class="step-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Desarrollo y Programación">
+                        <div class="step-number-overlay">03</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <div class="step-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Desarrollo y Programación</h3>
+                        </div>
+                        <p>Nuestro equipo de ingeniería construye la plataforma paso a paso. Te mantenemos al tanto del progreso regularmente, mostrándote avances reales sin marearte con términos técnicos incomprensibles.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="process-step-card reveal-up delay-0">
+                    <div class="step-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Lanzamiento">
+                        <div class="step-number-overlay">04</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <div class="step-icon"><i class="fas fa-rocket"></i></div>
+                            <h3>Lanzamiento y Soporte</h3>
+                        </div>
+                        <p>Ponemos el sistema en marcha de forma segura en la nube. Además, capacitamos a todo tu equipo y nos quedamos a tu lado ofreciendo soporte continuo para que la transición sea perfecta.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="faq-section" id="faq">
+        <div class="container text-center">
+            <h2 class="section-title reveal-up">Preguntas <span class="text-accent">Frecuentes</span></h2>
+            <p class="section-subtitle reveal-up delay-1">Resolvemos tus dudas sobre nuestra forma de trabajar y modelos de servicio.</p>
+        </div>
+
+        <div class="container faq-container">
+            <div class="accordion reveal-up delay-2">
+                
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿Cuánto tiempo toma desarrollar una plataforma a medida?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>El cronograma varía según la complejidad del requerimiento. Un sitio corporativo optimizado suele tomar entre 3 y 5 semanas, mientras que una WebApp interactiva o un sistema ERP a medida puede requerir de 8 a 12 semanas de desarrollo iterativo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿Qué incluye exactamente la Licencia Perpetua?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>Adquieres el 100% de los derechos de uso del software. Incluye el código fuente compilado, el despliegue inicial en tus servidores, configuración de administradores y la tranquilidad de no pagar tarifas transaccionales o comisiones por venta jamás.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿Es obligatorio contratar el soporte mensual (SLA)?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>No es obligatorio, pero lo recomendamos fuertemente. El soporte mensual garantiza actualizaciones de seguridad críticas, monitoreo de caídas, respaldos de bases de datos regulares y resolución prioritaria para que tu operación nunca se detenga.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿El sistema puede integrarse con herramientas que ya utilizamos?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>Sí. Construimos nuestras soluciones sobre arquitecturas modernas (como API REST), lo que nos permite integrarnos de manera nativa y fluida con CRMs, pasarelas de pago (Stripe, MercadoPago), servicios de email y facturación electrónica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿Ofrecen la infraestructura de servidores (Hosting)?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>Podemos gestionar toda la infraestructura por ti utilizando proveedores cloud de primer nivel (AWS, Vercel, Google Cloud) para garantizar alta disponibilidad. Alternativamente, podemos desplegar el sistema en los servidores on-premise que tu empresa ya posea.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <span class="accordion-title">¿Podemos escalar o modificar el software en el futuro?</span>
+                        <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="accordion-collapse">
+                        <div class="accordion-content">
+                            <p>Absolutamente. Escribimos código limpio, documentado y bajo patrones de diseño escalables. A medida que tu empresa crece, podemos desarrollar e integrar nuevos módulos sin necesidad de reescribir el sistema desde cero.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="contact-section">
+        <div class="container text-center reveal-up">
+            <h2 class="section-title">Escale su infraestructura <span class="text-accent">hoy</span></h2>
+            <p class="section-subtitle">Agende una consultoría técnica para evaluar la viabilidad y arquitectura de su próximo proyecto.</p>
+            <a href="https://wa.me/TUNUMERO" class="btn-primary btn-large">Contactar a un ingeniero</a>
+        </div>
+        <div class="copyright reveal-up delay-1">
+            <p>&copy; 2026 TechnoMode Solutions. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
